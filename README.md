@@ -1,4 +1,21 @@
-## Hi there 👋
+# Hello, I'm Dina 👋
+
+
+## About Me 👩🏻
+-  Current graduate student at Texas Tech University
+
+## Skill Set 💻
+
+####    Languages 
+
+[![My Skills](https://skillicons.dev/icons?i=py,r,js&perline=3)](https://skillicons.dev)
+
+
+
+
+
+## Contact :
+
 
 <!--
 **dinabounh/dinabounh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
